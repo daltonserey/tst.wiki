@@ -17,6 +17,7 @@
 * checkout
 * commit
 * add
+* rm
 
 ## Basic tst concepts
 
