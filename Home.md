@@ -4,10 +4,10 @@
 
 ## Basic TST Commands
 
-* login
-* checkout
-* commit
-* test
+* [[login]]
+* [[checkout]]
+* [[commit]]
+* [[test]]
 
 ## Activity Commands
 
