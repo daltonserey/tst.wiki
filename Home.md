@@ -18,6 +18,7 @@
 * [[commit]]
 * [[add]]
 * [[rm]]
+* [[share]]
 
 ## Basic tst concepts
 
