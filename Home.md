@@ -24,7 +24,7 @@
 
 ## Basic tst concepts
 
-* [[Activity]
+* [[Activity]]
 * [[Assignemnt]]
 * [[Event]]
 * [[Object directory]]
