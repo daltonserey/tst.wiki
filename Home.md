@@ -19,7 +19,12 @@
 * [[add]]
 * [[rm]]
 * [[share]]
+* [[assign]]
+* [[rename]]
 
 ## Basic tst concepts
 
-* [[tst object directory]]
+* [[Activity]
+* [[Assignemnt]]
+* [[Event]]
+* [[Object directory]]
