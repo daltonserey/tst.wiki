@@ -8,6 +8,7 @@
 * [[checkout]]
 * [[commit]]
 * [[test]]
+* [[config]]
 
 ## Activity Commands
 
