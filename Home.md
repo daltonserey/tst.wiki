@@ -12,12 +12,12 @@
 
 ## Activity Commands
 
-* new
-* status
-* checkout
-* commit
-* add
-* rm
+* [[new]]
+* [[status]]
+* [[checkout]]
+* [[commit]]
+* [[add]]
+* [[rm]]
 
 ## Basic tst concepts
 
