@@ -4,6 +4,6 @@ The login command allows the user log on to the TST server. It will spawn a web 
 
 ## Syntax
 
-    tst login [<email]
+    tst login [<email>]
 
 The optional `email` argument allows a user to provide his email within the command line itself.
