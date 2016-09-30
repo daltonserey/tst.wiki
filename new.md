@@ -9,5 +9,6 @@ tst new <type> <activity_name>
 ```
 
 Where `type` is one of `activity`, `group` or `event`.
+
 ---
 **Observation** The current implementation accepts only the `activity` type.
