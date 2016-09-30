@@ -1,6 +1,6 @@
 # Command: `sharing`
 
-Adds or removes collaborators to an activity.
+Adds or removes collaborators to an activity. This command must be run from within an activity directory.
 
 ## Syntax
 To add a collaborator, use:
