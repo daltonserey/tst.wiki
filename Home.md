@@ -18,7 +18,7 @@
 * [[commit]]
 * [[add]]
 * [[rm]]
-* [[share]]
+* [[sharing]]
 * [[assign]]
 * [[rename]]
 
