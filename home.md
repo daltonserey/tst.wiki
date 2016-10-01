@@ -16,6 +16,7 @@
 * [[commit]]
 * [[add]]
 * [[remove]]
+* [[ls]]
 * [[sharing]]
 * [[assign]]
 * [[rename]]
