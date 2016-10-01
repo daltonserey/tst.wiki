@@ -2,4 +2,8 @@ Custom commands provide additional functionality to tst. It is an appropriate wa
 
 ## Internal vs External Commands
 
-In tst there are two types of commands: internal and external. Internal commands are functions invoked from within the running process of the `tst` main script. External commands, on the other hand are scripts on their own that are invoked as separate processes.
+An internal command is a function invoked from within the running process of the `tst` main script. An external command, on the other hand is a completely independent script that is invoked by `tst` in a separate process. Internal commands are usually faster to run than external processes, but are limited to be written in python as a function. External commands can be written in any programming language (limited only by the environment in which they will run). Both can have access to `tst` services and facilities, so they can be easily integrated to the rest of the suite. 
+
+## Internal commands
+
+To write an internal command write a python
