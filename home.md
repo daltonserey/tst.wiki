@@ -15,7 +15,7 @@
 * [[checkout]]
 * [[commit]]
 * [[add]]
-* [[rm]]
+* [[remove]]
 * [[sharing]]
 * [[assign]]
 * [[rename]]
