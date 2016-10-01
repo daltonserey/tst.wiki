@@ -1,4 +1,4 @@
-Runs all available tests on all answer programs in the current directory. Tests are read from the `tst.json` file within the directory. Every file that is not part of the current directory is silently ignored.
+Runs all available tests on all answer programs in the current directory. Tests are read from the `tst.json` file within the directory. Every file that is not part of the current directory is silently ignored. The `test` command is the default tst command.
 
 ## Syntax
 
