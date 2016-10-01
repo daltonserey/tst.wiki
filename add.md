@@ -2,7 +2,7 @@ Adds files to the activity. This command does not create nor checks whether the 
 
 ## Syntax
 ```
-tst add [<modifier>...] filename...
+tst add [<public|private>] filename...
 ```
 
-Valid modifiers include: `secret` to make the files not available to assignments, which is the default value; `public` to make the files available to assignments; `executable` to make it executable; and `reference` to tag the files as model answers (or reference solutions to the problem).
+Files tagged `public` are delivered in assignments checkouts. Files `private` are delivered only to activity collaborators. The default value is private. This visibility can be changed using command [[set]].
