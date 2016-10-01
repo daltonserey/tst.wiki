@@ -1,0 +1,1 @@
+Removes a file from the activity. Observe that this command does not remove the file from the directory. It only removes it from the activity.
