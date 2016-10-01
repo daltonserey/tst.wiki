@@ -1,0 +1,1 @@
+Lists activity files. This command does not list contents of the directory. Instead, it lists the files that are supposed to be part of the activity. It also lists the visibility, mode and other metadata of the files.
