@@ -14,15 +14,15 @@ Where `username` is the name of the GitHub user that provides the custom command
 
 **Observation** The `install` command will not allow the installation of a command with the name of a standard tst command. 
 
-## How to write your own internal commands
+## How to write an internal custom command
 
-To write an internal command create a python script containing a single function named `tst_*` and put the code inside a file named `tst_*.py`, where `*` stands for the name of the command you want to create. The function must receive a single parameter: `args` which is the list of arguments typed by the user in the command line. The only expected behaviour is that the function finishes its execution successfully.
+To write an internal command create a python script containing a single function named `tst_*` and put the code inside a file named `tst_*.py`, where `*` stands for the name of the command you want to create. The function must receive a single parameter: `args` which is the list of arguments typed by the user in the command line. The only expected behaviour is that the function finishes its execution successfully. Obviously, it is assumed the function does not corrupt the config and tstjson objects as well as any user files, as the function has full access to them.
 
 > (*Next release only*) In the next release, the function will receive two additional arguments: `tstjson` and `config`. The `tstjson` is an object containing information about the current directory where the command was executed (or `None` if is not a tst directory). And the `config` argument is a json object containing information about the user's tst installation. In the current installation, raw dictionaries containing the same data can be obtained importing `tstlib` and using the functions `read_config` and `read_tstjson`.
 
-To install the command either save it as a GitHub Gist and use the installation mentioned above or install it directly from the file (see below).
+To install and distribute the command save it as a GitHub Gist and use the installation mentioned above. To test and install it directly from the file see instructions below.
 
-## How to write your own external commands
+## How to write an external custom command
 
 To write an external command create an executable file and name it `tst-*`. External commands can be written in any language. In fact, some of the standard tst external commands are written in `bash` and some are being developed in other languages as well.
 
