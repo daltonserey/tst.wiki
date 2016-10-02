@@ -2,28 +2,23 @@ Custom commands provide additional or custom functionality to tst. It is an appr
 
 ## Internal vs External Commands
 
-Custom commands can be of two types: internal and external. An internal command is a function invoked from within the running process of the `tst` main script. An external command, on the other hand is a completely independent script that is invoked by `tst` in a separate process. Internal commands are usually faster to run, but are limited to be written as a python function. External commands can be written in any programming language (limited only by the environment in which they will run). Both types of commands have access to `tst` services and facilities, so they can be easily integrated to the rest of the suite.
+There are two types of commands in tst: internal and external. An internal command is a function invoked from within the running process of `tst`. An external command, on the other hand is a completely independent script that is invoked by `tst` in a separate process. Internal commands are usually faster to run, but are limited to be written as a python function. External commands can be slower, but can be written in any programming language (limited only by the environment in which they will run). Both types of commands have access to `tst` services, so they can be easily integrated to the rest of the suite.
 
 ## How to install custom commands
 
-Custom commands are supposed to be hosted in GitHub as gists. To install a custom command use the `custom` tst command. The syntax is:
+Distributable custom commands are supposed to be hosted in GitHub as gists. To install a custom command use the `install` tst command. The syntax is:
 ```
-tst custom <username:command>
+tst install <username:command>
 ```
-The `username` is the name of the GitHub user that provides the custom command code. And the `command` is the name of the command the user wants to install. The command will present a disclaimer and notify the user about the risks of installing third party software. The same command can be run again to install updates of the code. Beware that the `custom` tst command will not install any command with names already used by standard tst commands.
+Where `username` is the name of the GitHub user that provides the custom command code. And `command` is the name of the command the user wants to install. The installation will present a disclaimer and notify the user about the risks of installing third party software. To update the command files, just run the `install` command again. The same command can be run again to install updates of the code.
 
-## How to install custom commands from local file
+**Observation** The `install` command will not allow the installation of a command with the name of a standard tst command. 
 
-Custom commands can also be installed from code in a local file. The file must be named according to the following convention: files for internal commands must be named `tst_*.py`. External commands, on the other hand, must be named `tst-*` (observe that no extension is used). To install the command, use:
+## How to write your own internal commands
 
+To write an internal command create a python script containing a single function named `tst_*`, where `*` stands for the name of the command you want to provide. The function must receive a single parameter: `args` which is the list of arguments typed by the user in the command line. The only expected behaviour is that function finishes its execution successfully.
 
-## How to write internal commands
-
-To write an internal command write a python script that provides a function named `tst_*` (replace `*` by the actual name of the command to provide). The only expected behaviour is that function finishes its execution successfully. The function is invoked within a try except block and any exception will be reported as an error in the command itself. The function is passed three arguments: the list of the command line arguments passed to the command, the `tst.json` object and the tst config object. To add (or update) a custom internal command use:
-```
-tst custom filename.py
-```
-Observe that the fact that the command is internal is inferred by `tst` from the filename. First, it must have a `.py` extension. Second, it must have a function named `tst_*`within it. Observe that to work properly the script should not do any i/o at import time.
+> (*In next release*) The `tstjson` argument is a json like object containing information of the current directory where the command was executed (or `None` if is not a tst directory). And the `config` argument is a json object containing information about the user's tst installation.
 
 ## External commands
 
@@ -34,6 +29,16 @@ tst custom tst-<command> [--overwrite]
 Again, observe that `tst` will infer this is an external command from the filename used.
 
 Beware that if the command you provide is equal to any existing external command it will not overwrite the original command. To do this, use the `--overwrite` option.
+
+
+## Installing and testing custom commands from files
+
+You can install a command directly from its file. This makes it easier to install and test custom commands, before deploying them to GitHub. To install a custom command from its file, use:
+```
+tst install <filename>
+```
+Observe that the `install` command infers that the installation has to use a file because there is no `:` in its argument. However, observe that in this case, the argument is not the name of the command, but instead the filename. Despite this difference the file has to named according to the conventions: `tst_*.py` for internal commands and `tst-*` for external ones.
+
 
 ## Gist custom commands
 
