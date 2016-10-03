@@ -1,4 +1,4 @@
-**Disclaimer**. This wiki documents the specification of tst, not its current implementation. That means, some of the features described here may not be implemented yet. I will make an effort to let it clear whenever it is possible... but we all know how hard it is to keep documentation in synch with code.
+**Disclaimer**. This wiki documents the mostly the specification of tst, not necessarily its current implementation. Thus, some of the features described here may not be implemented yet or may be implemented in a slightly different way. I will make an effort to let it clear whenever it is possible.
 
 ## Basic tst concepts
 
