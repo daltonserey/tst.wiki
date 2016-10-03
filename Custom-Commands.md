@@ -14,9 +14,16 @@ Where `username` is the name of the GitHub user that provides the custom command
 
 **Observation** The `install` command will not allow the installation of a command with the name of a standard tst command. 
 
+## How to uninstall a custom command
+Use
+```
+tst uninstall <command>
+```
+This command will remove all files installed for the custom command. You cannot uninstall standard tst commands.
+
 ## How to write an internal custom command
 
-To write an internal command create a python script containing a single function named `tst_*` and put the code inside a file named `tst_*.py`, where `*` stands for the name of the command you want to create. The function must receive a single parameter: `args` which is the list of arguments typed by the user in the command line. The only expected behaviour is that the function finishes its execution successfully. Obviously, it is assumed the function does not corrupt the config and tstjson objects as well as any user files, as the function has full access to them.
+To write an internal command create a python script containing a single function named `tst_*` and put the code inside a file named `tst_*.py`, where `*` stands for the name of the command you want to create. The function must receive a single parameter: `args` which is the list of arguments typed by the user in the command line. The only expected behaviour is that the function finishes its execution successfully. Obviously, it is assumed the function does not corrupt the config and tstjson objects as well as any user files, as the function has full access to them. Give the function a one line `__doc__` string to make it the one line help used by the `help` command.
 
 > (*Next release only*) In the next release, the function will receive two additional arguments: `tstjson` and `config`. The `tstjson` is an object containing information about the current directory where the command was executed (or `None` if is not a tst directory). And the `config` argument is a json object containing information about the user's tst installation. In the current installation, raw dictionaries containing the same data can be obtained importing `tstlib` and using the functions `read_config` and `read_tstjson`.
 
@@ -24,7 +31,7 @@ To install and distribute the command save it as a GitHub Gist and use the insta
 
 ## How to write an external custom command
 
-To write an external command create an executable file and name it `tst-*`. External commands can be written in any language. In fact, some of the standard tst external commands are written in `bash` and some are being developed in other languages as well.
+To write an external command create an executable file and name it `tst-*`. External commands can be written in any language. In fact, some of the standard tst external commands are written in `bash` and some are being developed in other languages as well. Make it have a `--one-line-help` option that prints a one line help string. It will be used by the `help` command of `tst`.
 
 ## Install and test custom commands from files
 
@@ -36,7 +43,10 @@ Observe that the `install` command infers that the installation is from a file b
 
 ## Examples
 
-Add some examples online.
+Try installing the `daltonserey:example`, `daltonserey:interno` and `daltonserey:extra` commands (the `extra` command uses a two files gist). Take a look at their code in gist:
+* [daltonserey:example](https://gist.github.com/daltonserey/9db4796b662f0314ba193b348c3f7528) 
+* [daltonserey:interno](https://gist.github.com/daltonserey/f33bfe4c804f8d9a1cea39fbe8ceaee0)
+* [daltonserey:extra](https://gist.github.com/daltonserey/ad774f4565653331a20b2d11dfd5b5aa)
 
 ## See also
 
