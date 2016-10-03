@@ -2,7 +2,9 @@
 
 ## Customization
 
+* [[Configuration]]
 * [[Custom Commands]]
+* [[Plugins]]
 
 ## Basic TST Commands
 
