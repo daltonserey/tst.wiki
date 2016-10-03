@@ -1,5 +1,9 @@
 **Disclaimer**. This wiki documents the specification of tst, not its current implementation. That means, some of the features described here may not be implemented yet. I will make an effort to let it clear whenever it is possible... but we all know how hard it is to keep documentation in synch with code.
 
+## Customization
+
+* [[Custom Commands]]
+
 ## Basic TST Commands
 
 * [[login]]
