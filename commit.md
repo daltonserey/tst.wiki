@@ -1,4 +1,4 @@
-> IMPORTANT. Remember that during the experimental phase, the `commit` command is named `commit2` to avoid problems with the original `commit` command. In the near future, the two commands will be merged.
+> IMPORTANT. Remember that during the experimental phase, the `commit` command is named `commit2` to avoid problems with the original `commit` command. In the near future, the two commands will be merged. See the documentation of the [[new commit]].
 
 The `commit` command allows a user to send his current answer to an assignment to the server. The command will send a copy of the file indicated in the command line to the server.
 
