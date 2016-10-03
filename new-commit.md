@@ -1,0 +1,1 @@
+Saves the content of the tst object in the current directory to the server. If the object is an activity it attempts to save a new version of the activity to the server. If the local activity has not changed, nothing is done.
