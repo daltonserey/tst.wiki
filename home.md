@@ -30,6 +30,6 @@
 * [[add]]
 * [[remove]]
 * [[ls]]
-* [[sharing]]
+* [[user]]
 * [[assign]]
 * [[rename]]
