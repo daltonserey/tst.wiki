@@ -1,7 +1,6 @@
 > This page and all the videos are in portuguese.
 
-1. Como criar uma atividade no tst
-- `https://www.youtube.com/watch?v=Ua21h6g5E2I`
+1. [Como criar uma atividade no tst](https://www.youtube.com/watch?v=Ua21h6g5E2I)
 
 2. Como editar o texto de uma atividade
 - `https://www.youtube.com/watch?v=t5hWBMiX84I`
