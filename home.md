@@ -23,7 +23,7 @@
 
 ## Activity Commands
 
-* [List of short videos/screencasts with explanations about the commands](https://github.com/daltonserey/tst/wiki/videos)
+* [Short videos/screencasts with explanations (in portuguese)](https://github.com/daltonserey/tst/wiki/videos)
 * [[new]]
 * [[status]]
 * [[checkout]]
