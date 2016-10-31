@@ -32,5 +32,5 @@
 * [[remove]]
 * [[ls]]
 * [[share]]
-* [[assign]]
+* [[release]]
 * [[rename]]
