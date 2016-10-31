@@ -1,13 +1,17 @@
-The `checkout` command allows a user to download all files of an assignment, activity, group or event. The command requires a single argument, the identification of the assignment or activity, which is an integer identifier or a name. If you use a name and there is more than one object named the same, the command will give you a list of alternatives and respective indexes to choose among the alternatives. To actually choose one of them, run the command again, adding the proper `--index` (or `-i` to make it shorter) argument.
+The `checkout` command allows a user to download all files of an assignment, activity, group or event he has access to. In its simples form, the command requires a single argument, namely the identification of the assignment or activity, which is either its integer identifier or a name. If the user has access to more than one object with the same name, the command will present a list of alternatives and respective indexes to choose. To actually choose one of them, the user must run the command again, adding the proper `--index` (or `-i` to make it shorter) argument.
 
-The command can also be run without arguments within the directory of a tst object. In this case, tst will update the local copy from the server. If the local copy has been changed, however, it will require a `--overwrite` option to discard and overwrite any local changes.
+The command can also be run without any arguments from within the directory of a tst object. In this case, tst downloads any updates in the server and applies them to the local copy. If the local copy has been changed, however, tst will notify the user and require a `--overwrite` option to discard and overwrite any local changes.
 
 ## Syntax
 
     tst checkout [<id>|<name>] [--index|-i <index>]
+
+This command creates a new directory, using the `id` or `name` given, downloads the object files from the server and puts them inside the directory, along with the necessary data structure to support other tst commands.
+
     tst checkout
+
+This syntax can be used only within a tst directory. It downloads all updates available in the server and applies them to the local copy of the object. In this case, no directory is created.
+
     tst checkout --overwrite
 
-## Semantics
-
-The command will create a directory, using the `id` or `name` given, and put all files of the object inside the directory. If the command is run within an existing tst directory, it will update the contents, but not create another directory. 
+The `--overwrite` must be used when there are non saved local changes in the object. The `--overwrite` options makes tst ignore and discard local changes and overwrite the files with the data downloaded from the server.
