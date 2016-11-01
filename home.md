@@ -26,8 +26,9 @@
 * [Short videos/screencasts with explanations (in portuguese)](https://github.com/daltonserey/tst/wiki/videos)
 * [[new]]
 * [[status]]
-* [[checkout]]
 * [[commit]]
+* [[checkout]]
+* [[delete]]
 * [[add]]
 * [[remove]]
 * [[ls]]
