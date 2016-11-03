@@ -28,6 +28,7 @@
 * [[status]]
 * [[commit]]
 * [[checkout]]
+* [[list]]
 * [[delete]]
 * [[add]]
 * [[remove]]
