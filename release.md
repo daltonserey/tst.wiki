@@ -24,7 +24,7 @@ Use the syntax above to pre-release the activity to individual users. This is us
 
 Use this syntax to **effectively release** the activity to the users of a group (if no group is named, the user's current group will be used). Observe that the indication of the unit is mandatory and must use a valid unit name for the intended group. When this syntax is used for the first time, the state of the activity is changed from `draft` to `enabled` and its version number is changed from `0.x.x` to `1.0.0`. When it is used after the activity has already been released, it only adds the group to the list of viewers of the activity or changes the unit to use with the activity in that group.
 
-`tst release --disable`
+`tst release --disable`<br>
 `tst release --enabled`
 
 Use this syntax to change the state of the activity either to `disabled` or to `--enabled` (see [[activity states]]). This affects only the state of the activity.
