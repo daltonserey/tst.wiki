@@ -20,7 +20,7 @@ Use the syntax above to get a brief report on the current release state of the a
 
 Use the syntax above to pre-release the activity to individual users. This is useful during the development of the activity. It makes the activity visible to those specific users so they can create evaluation assignments to themselves. Observe that users are added to the list of users who can view the activity. The unit is optional. If it is not used the generic `*` unit will be used (which is accepted by all groups). This syntax doesn't change the state or the version number of the activity.
 
-`tst release --group [<groupname>] --unit <unitname>`
+`tst release --group [<groupname>] <unitname>`
 
 Use this syntax to **effectively release** the activity to the users of a group (if no group is named, the user's current group will be used). Observe that the indication of the unit is mandatory and must use a valid unit name for the intended group. When this syntax is used for the first time, the state of the activity is changed from `draft` to `enabled` and its version number is changed from `0.x.x` to `1.0.0`. When it is used after the activity has already been released, it only adds the group to the list of viewers of the activity or changes the unit to use with the activity in that group.
 
