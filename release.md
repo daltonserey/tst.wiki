@@ -24,7 +24,7 @@ Use the syntax above to get a brief report on the current release state of the a
 
 Use the syntax above to pre-release the activity to individual users. This is useful during the development of the activity. It makes the activity visible to those specific users so they can create evaluation assignments to themselves. Observe that users are added to the list of users who can view the activity. The unit is optional. If it is not used the generic `*` unit will be used (which is accepted by all groups). This syntax doesn't change the state or the version number of the activity.
 
-### Release
+### Public release
 
 `tst release [--group {<groupname>,:none,:all}] --unit <unitname>`
 
