@@ -12,6 +12,8 @@ Once the activity is effectively released (or once the state goes from `draft` t
 
 ## Syntax
 
+### Release status
+
 `tst release`
 
 Use the syntax above to get a brief report on the current release state of the activity. It can be used in any state and has no effects on the activity at all.
