@@ -30,7 +30,7 @@
 * [[checkout]]
 * [[list]]
 * [[delete]]
-* [[add]]
+* [[file]]
 * [[remove]]
 * [[ls]]
 * [[share]]
