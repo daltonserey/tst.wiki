@@ -1,4 +1,4 @@
-Custom commands are used to provide additional or custom functionality within tst. It is an appropriate way to experiment with new commands before they are definitely added to the code base. Or to add customised functionality to some specific use or environment.
+Custom commands are used to provide additional or custom functionality within tst. It is an appropriate way to experiment with new commands before they are definitely added to the code base. Or to add customised functionality to some specific use or environment. :thinking:
 
 ## Internal vs External Commands
 
